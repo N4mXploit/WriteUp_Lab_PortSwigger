@@ -1,7 +1,8 @@
 
 <img width="1002" height="515" alt="image" src="https://github.com/user-attachments/assets/3eea67e7-0b79-40de-8140-a5bb6905e4c5" />
 
----</br>
+---
+
 # Tổng Quan
 
 Khi ta lướt web như một user bình thường khi ta mở ảnh trong tab mới thì url:
