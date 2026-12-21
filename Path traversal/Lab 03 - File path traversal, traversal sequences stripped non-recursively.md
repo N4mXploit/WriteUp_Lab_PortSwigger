@@ -1,4 +1,5 @@
 <img width="988" height="543" alt="image" src="https://github.com/user-attachments/assets/caed2645-1d8c-43e5-950e-6aff88a4dd24" />
+
 # Tổng Quan
 
 Đầu tiên ta mở Burp Suite và tiến hành crawl web để check các endpoint có thể xảy ra khi đó ta phát hiện có endpoint:
