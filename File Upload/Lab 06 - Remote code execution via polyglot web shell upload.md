@@ -80,6 +80,7 @@ Ta bấm upload:
 <img width="2559" height="1465" alt="image" src="https://github.com/user-attachments/assets/aa512a8b-6522-4734-9507-91e99b8e793b" />
 
 Vậy là ta đã thành công upload file `webshell.php`</br>
+
 Ta tiến hành thử truy cập vào file `webshell.php`:
 <img width="1279" height="734" alt="image" src="https://github.com/user-attachments/assets/3b761a48-6206-49c2-80d6-259af6e8efe8" />
 
